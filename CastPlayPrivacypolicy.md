@@ -1,6 +1,6 @@
 # Privacy Policy
 
-ChaungWei built the CastPlay app as a Free app. This SERVICE is provided by ChaungWei at no cost and is intended for use as is.
+Shenzhen Chuangwei-RGB Electronics Co.,Ltd. built the CastPlay app as a Free app. This SERVICE is provided by Shenzhen Chuangwei-RGB Electronics Co.,Ltd. at no cost and is intended for use as is.
 
 This page is used to inform visitors regarding our policies with the collection, use, and disclosure of Personal Information if anyone decided to use our Service.
 
